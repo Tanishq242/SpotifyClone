@@ -16,11 +16,3 @@ This project lets you **play, pause, seek, shuffle, and repeat songs** with a cl
 - 🖼️ Dynamic UI (song name, artist, and album art update)  
 
 ---
-
-## 📂 Project Structure
-spotify-clone/
-│── index.html # Main HTML file
-│── style.css # Styling (responsive layout, animations, etc.)
-│── script.js # Audio logic (play, pause, shuffle, repeat, seek)
-│── /songs # Folder containing MP3 files
-│── /images # Album covers, icons, etc.
